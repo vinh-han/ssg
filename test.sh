@@ -1,0 +1,12 @@
+PYTHONPATH=src python3 -m unittest tests.test_textnode
+PYTHONPATH=src python3 -m unittest tests.test_htmlnode
+PYTHONPATH=src python3 -m unittest tests.test_leafnode
+PYTHONPATH=src python3 -m unittest tests.test_parentnode
+PYTHONPATH=src python3 -m unittest tests.test_split_nodes_delimiter
+PYTHONPATH=src python3 -m unittest tests.test_image_link_markdown_extract
+PYTHONPATH=src python3 -m unittest tests.test_split_node_links_and_images
+PYTHONPATH=src python3 -m unittest tests.test_text_to_textnodes
+PYTHONPATH=src python3 -m unittest tests.test_markdown_blocks
+PYTHONPATH=src python3 -m unittest tests.test_block_to_block_type
+PYTHONPATH=src python3 -m unittest tests.test_markdown_to_html
+PYTHONPATH=src python3 -m unittest tests.test_extract_title
